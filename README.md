@@ -58,7 +58,7 @@ Todo el motor estadístico (χ², binomial exacta, Wilson, rachas, regresión lo
 ## Instalación local
 
 ```bash
-git clone https://github.com/saaqes/ANALYTICS.git
+git clone https://github.com/saqees/ANALYTICS.git
 cd ANALYTICS
 npm install
 cp .env.example .env
@@ -153,7 +153,7 @@ npm run typecheck
 
 El repositorio incluye `render.yaml` (Blueprint): crea el servicio web y la base PostgreSQL, genera `ENCRYPTION_KEY` y conecta `DATABASE_URL` automáticamente.
 
-1. Abre **[Deploy to Render](https://render.com/deploy?repo=https://github.com/saaqes/ANALYTICS)** e inicia sesión con GitHub.
+1. Abre **[Deploy to Render](https://render.com/deploy?repo=https://github.com/saqees/ANALYTICS)** e inicia sesión con GitHub.
 2. Render pedirá `DERIV_CLIENT_ID` (puedes dejarlo vacío al principio) y `OPENAI_API_KEY` (opcional).
 3. Pulsa **Deploy Blueprint**. La primera compilación tarda unos minutos; las migraciones se aplican al arrancar.
 4. Copia la URL pública (por ejemplo `https://analytics-xxxx.onrender.com`) y registra en Deriv el redirect URI `https://analytics-xxxx.onrender.com/api/deriv/callback`. `APP_URL` y `DERIV_REDIRECT_URI` se deducen de `RENDER_EXTERNAL_URL`; defínelos solo si usas un dominio propio.

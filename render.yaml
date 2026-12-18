@@ -1,5 +1,5 @@
 # Blueprint de Render para ANALYTICS.
-# Despliegue: https://render.com/deploy?repo=https://github.com/saaqes/ANALYTICS
+# Despliegue: https://render.com/deploy?repo=https://github.com/saqees/ANALYTICS
 # Render pedirá los valores marcados con sync: false (DERIV_CLIENT_ID, OPENAI_API_KEY).
 services:
   - type: web
